@@ -1,0 +1,14 @@
+const users = [
+    {
+        id: 1,
+        name: 'John Doe',
+        email: 'john@gmail.com'
+    },
+    {
+        id: 2,
+        name: 'Jane Smith',
+        email: 'jane@gmail.com'
+    }
+];
+
+export default users;
